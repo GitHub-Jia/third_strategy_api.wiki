@@ -23,14 +23,14 @@ false
 说明：stgKey：决策key（必输，由我们提供）；uuid:app_id@_@use_seq （SM4加密，必输）；app_id:三方在银行编号，例：app_id:QUL20402005 全流量时代
 ## Sample
 ### request
-POST https://112.26.198.149:19443/anyest/api/{channelNo} 
-Accept: application/json 
-Content-Type: application/json 
-RequestBody: {
-    "stgKey": "addcaqsaeepwwcpy",
-    "uuid": "396fb4f5 8f1d4a7ded57865558f1b6c7",
-    "eventTime": "20200415141005"
-}
+* POST https://112.26.198.149:19443/anyest/api/{channelNo} 
+* Accept: application/json 
+* Content-Type: application/json 
+* RequestBody: {
+*     "stgKey": "addcaqsaeepwwcpy",
+*     "uuid": "396fb4f5 8f1d4a7ded57865558f1b6c7",
+*     "eventTime": "20200415141005"
+* }
 ## response
 {"status":"SUCCESS",
 "data"：{"eventId":"158814700261092436573",
