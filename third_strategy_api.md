@@ -8,17 +8,7 @@ POST
 ## Auth Required
 false
 ## PathVariable
-{| class="wikitable" 
-|-
-! name
-! description
-! required
-|-
-| channelNo
-| 第三方渠道号
-| true
-|-
-| 
-| 
-| 
-|}
+| name      | description  | required |
+|-----------|--------------|----------|
+| channelNo | 第三方渠道号 | true     |
+|           |              |          |
