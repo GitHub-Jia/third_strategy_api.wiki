@@ -27,9 +27,9 @@ false
 * Accept: application/json 
 * Content-Type: application/json 
 * RequestBody: {
-*     "stgKey": "addcaqsaeepwwcpy",
-*     "uuid": "396fb4f5 8f1d4a7ded57865558f1b6c7",
-*     "eventTime": "20200415141005"
+     "stgKey": "addcaqsaeepwwcpy",
+     "uuid": "396fb4f58f1d4a7ded57865558f1b6c7",
+     "eventTime": "20200415141005"
 * }
 ## response
 {"status":"SUCCESS",
@@ -41,8 +41,8 @@ false
 "consume":18,
 "responseTimestamp":1588147002627,
 "reason":null}
-字段解释：
-  eventId：事件ID （标识一个事件）
-  strategyCode：策略CODE （之前ES的索引）
-  version：策略版本 
-  eventConsume：本次事件策略耗时(毫秒)
+* 字段解释：
+*   eventId：事件ID （标识一个事件）
+*   strategyCode：策略CODE （之前ES的索引）
+*   version：策略版本 
+*   eventConsume：本次事件策略耗时(毫秒)
