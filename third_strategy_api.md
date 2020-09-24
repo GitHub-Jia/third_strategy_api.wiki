@@ -19,6 +19,7 @@ false
     "xxx": "xxx",
     ...
 }
+
 说明：stgKey：决策key（由我们提供）；uuid:app_id@_@use_seq SM4加密；app_id:三方在银行编号，例：app_id:QUL20402005 全流量时代
 
 
