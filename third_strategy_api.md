@@ -8,11 +8,17 @@ POST
 ## Auth Required
 false
 ## PathVariable
-`\begin{table}[]
-\begin{tabular}{lll}
-\cline{1-1}
-\multicolumn{1}{|l|}{name} & description & required \\ \cline{1-1}
-channelNo                  & 第三方渠道号      & true     \\
-                           &             &         
-\end{tabular}
-\end{table}`
+{| class="wikitable" 
+|-
+! name
+! description
+! required
+|-
+| channelNo
+| 第三方渠道号
+| true
+|-
+| 
+| 
+| 
+|}
