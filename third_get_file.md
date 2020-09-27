@@ -26,5 +26,5 @@ false
 * 第二行：custNo:xxxx,stgkey:xxxxx,time:xxxx,filexx:xxxx,filexx:xxxx
 * .....
 * 第N行：custNo:xxxx,stgkey:xxxxx,time:xxxx,filexx:xxxx,filexx:xxxx
-* 说明：custNo，stgkey，time为固定字段；filex:xxxx为可拓展字段，file为前缀,如fileUserNum:10
+* 说明：custNo，stgkey，time为固定字段；filexx:xxxx为可拓展字段，file为前缀,如fileUserNum:10
 
