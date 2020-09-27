@@ -1,6 +1,8 @@
 # 第三方取文件接口
 ## url
 https://112.26.198.149:19443/anyest/file/anyest/{channelNo}/
+## login
+user/password
 ## Format
 JSON
 ## Request Method
