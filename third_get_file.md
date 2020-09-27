@@ -2,7 +2,7 @@
 ## url
 https://112.26.198.149:19443/anyest/file/anyest/{channelNo}/
 ## login
-user/password
+username/password
 ## Format
 JSON
 ## Request Method
