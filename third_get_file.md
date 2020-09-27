@@ -13,11 +13,11 @@ false
 | channelNo | 第三方渠道号 | true     |
 |           |              |          |
 ## 目录结构
-upload/
-├── yyyy
-    ├── mm
-        ├── dd
-           └── file
+* ../
+* ├── yyyy
+*     ├── mm
+*         ├── dd
+*            └── file
   
 
 
